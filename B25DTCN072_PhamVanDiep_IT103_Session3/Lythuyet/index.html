@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" method="post">
+        <div>
+            <label for="Username">Tên người dùng:</label>
+            <input type="text" placeholder="Phạm Văn A" maxlength="10" minlength="2" name="Username" id="Username" required>
+        </div>                                                                                                                                                                                                                                                                                               
+        <br>
+        <div>Tuổi: <input type="number" name="age"></div>
+        <br>
+        <div>Email: <input type="email" name="email" readonly value="diepdz29012k7@gamil.com"></div>
+        <br>
+        <div>Chọn màu yêu thích: <input type="color" name="color"></div>
+        <br>
+        <div>Ngày tháng năm sinh: <input type="date" name="date"></div>
+        <br>
+        <div>Mật khẩu: <input type="password" name="password"></div>
+        <br>
+        <textarea name="" id="" rows="10" placeholder="Nhap mieu ta"></textarea>
+        <br>
+        <div>
+            <label for="nam">Nam</label>
+            <input type="checkbox" id="nam" name="sex" value="nam">
+            <label for="nu">Nu</label>
+            <input type="checkbox" id="nu" name="sex" value="nu">
+        </div>
+        <br>
+        <div>
+            <label for="city">Thanh pho sinh song:</label>
+            <select name="city" id="city" multiple>
+                <option value="haNoi">Ha Noi</option>
+                <option value="hoChiMinh">Ho Chi Minh</option>
+                <option value="haNam" disabled>Ha Nam</option>
+            </select>
+        </div>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
